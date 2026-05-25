@@ -1,0 +1,3 @@
+instance,approach,mode,feasible,total_distance,runtime_s,vehicles_used
+C201,Atskaites risinajums,-,True,590.0,60.011,3
+C201,Automatiska rezima izvele,B,True,590.0,60.003,3
